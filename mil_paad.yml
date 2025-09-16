@@ -1,0 +1,24 @@
+name: mil-project
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch::pytorch 
+  - pytorch::torchvision
+  - pytorch::torchaudio
+  - cudatoolkit=11.8  # Removed pytorch:: prefix
+  - openslide-python
+  - lifelines
+  - scikit-learn
+  - matplotlib
+  - pandas
+  - seaborn
+  - pip
+  - pip:
+    - timm
+    - yagmail
+    - opencv-python
+    - transformers
